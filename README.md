@@ -29,7 +29,7 @@
 
 | Platform | Architecture | Download |
 |---|---|---|
-| Windows 10 / 11 | `x64` (`amd64`) | [**veyro-windows-amd64.exe (v1.0.0)**](https://github.com/distantguy-h/Veyro-router/releases/download/v1.0.0/veyro-windows-amd64.exe) |
+| Windows 10 / 11 | `x64` (`amd64`) | [**veyro-local-release.exe (v1.0.0)**](https://github.com/distantguy-h/Veyro-router/releases/download/v1.0.0/veyro-local-release.exe) |
 
 > **Note:** On first launch, Windows SmartScreen may show a prompt for unsigned binaries. Click **More info** → **Run anyway** to start Veyro.
 
@@ -37,7 +37,7 @@
 
 ## Quick Start
 
-1. **Download & Run** `veyro-windows-amd64.exe` — Veyro starts in the System Tray and opens the dashboard.
+1. **Download & Run** `veyro-local-release.exe` — Veyro starts in the System Tray and opens the dashboard.
 2. **Activate License** — Enter your Veyro License Key to enable cloud features.
 3. **Add Providers** — Go to **Providers** and sign in to your AI accounts.
 4. **Connect Your IDE / Agent** — Point your client to `http://127.0.0.1:3425/v1` (or enable **Gateway → Cloudflare Tunnel** + **Gateway keys** for remote access).
