@@ -6,7 +6,7 @@ AI gateway & router dành cho Windows.
 
 Tải bản mới nhất tại trang [Releases](https://github.com/distantguy-h/Veyro-router/releases/latest):
 
-- **Windows (x64):** [veyro-windows-amd64.exe](https://github.com/distantguy-h/Veyro-router/releases/download/v1.0.1/veyro-windows-amd64.exe)
+- **Windows (x64):** [veyro-windows-amd64.exe](https://github.com/distantguy-h/Veyro-router/releases/download/v1.0.2/veyro-windows-amd64.exe)
 
 ## Cài đặt nhanh
 
